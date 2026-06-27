@@ -99,3 +99,25 @@ c = False      # bool
 <img width="1616" height="850" alt="image" src="https://github.com/user-attachments/assets/fe34b7a5-94d6-4c53-8af2-713da4d32ee3" />
 <img width="1136" height="586" alt="image" src="https://github.com/user-attachments/assets/5446fb64-20a4-4d21-978a-4a9c38663977" />
 <img width="1532" height="484" alt="image" src="https://github.com/user-attachments/assets/3e6d3ee2-5637-4c0e-815c-9f89db5d88d8" />
+
+
+<img width="1736" height="266" alt="image" src="https://github.com/user-attachments/assets/013c4ec3-6864-4ecb-829e-e42c556e1055" />
+<img width="1532" height="856" alt="image" src="https://github.com/user-attachments/assets/a14f4f99-feb4-46ed-916d-6b8d3dcf7fc8" />
+<img width="1214" height="262" alt="image" src="https://github.com/user-attachments/assets/de0decc3-2813-406a-832e-8fd1335dabf6" />
+
+```python
+x = 5
+x = str(x)    # we converted int to str manually
+print(type(x))  # <class 'str'>
+
+```
+<img width="1182" height="126" alt="image" src="https://github.com/user-attachments/assets/71bc41c7-ba0f-4d48-b6ec-04f26d76ec71" />
+
+```python
+x = 10       # int
+y = 2.5      # float
+z = x + y    # Python automatically converts x to float
+print(z)       # 12.5
+print(type(z)) # <class 'float'>
+```
+<img width="1498" height="602" alt="image" src="https://github.com/user-attachments/assets/824269f2-583d-473d-81cb-c2ef5f8e0d20" />
