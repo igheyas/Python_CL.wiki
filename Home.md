@@ -1,7 +1,9 @@
 OUTLIER AI — PYTHON MASTER PLAN
 STAGE 1 — Core Python (foundation for everything)
 
-[Variables, Data Types, Type Conversion]()
+[Variables, Data Types, Type Conversion](https://github.com/igheyas/Python_CL/wiki/Variables_Data-Types,_Type-Conversion)
+
+
 Strings & String Methods
 Lists, Tuples, Sets, Dictionaries
 Conditionals & Loops
