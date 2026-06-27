@@ -79,3 +79,7 @@ print(bool([1,2]))  # True
 ```
 <img width="1318" height="718" alt="image" src="https://github.com/user-attachments/assets/98008aa5-0d15-4640-ac00-dfbc28fcffe5" />
 <img width="1178" height="240" alt="image" src="https://github.com/user-attachments/assets/c5b489a2-19df-4bfa-9e69-467efe0179d8" />
+
+<img width="1220" height="720" alt="image" src="https://github.com/user-attachments/assets/dab92232-83d9-4fa2-8a44-821919016a69" />
+<img width="1594" height="962" alt="image" src="https://github.com/user-attachments/assets/dbaecc40-0e12-4bea-a3a5-f66502b5584c" />
+<img width="1078" height="180" alt="image" src="https://github.com/user-attachments/assets/0cec7dce-acb8-44da-a537-1ecb6eb883a6" />
