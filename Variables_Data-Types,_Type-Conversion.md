@@ -121,3 +121,5 @@ print(z)       # 12.5
 print(type(z)) # <class 'float'>
 ```
 <img width="1498" height="602" alt="image" src="https://github.com/user-attachments/assets/824269f2-583d-473d-81cb-c2ef5f8e0d20" />
+
+<img width="1528" height="228" alt="image" src="https://github.com/user-attachments/assets/68a239c5-8391-4a83-8978-69f931a44371" />
