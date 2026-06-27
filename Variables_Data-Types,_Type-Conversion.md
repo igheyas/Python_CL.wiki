@@ -94,3 +94,8 @@ c = False      # bool
 ```
 
 <img width="1902" height="498" alt="image" src="https://github.com/user-attachments/assets/2b36ec22-02ff-416e-bb3a-7318e50498a8" />
+
+<img width="1492" height="168" alt="image" src="https://github.com/user-attachments/assets/132d2db7-7562-4e75-8bfe-0e894622e80d" />
+<img width="1616" height="850" alt="image" src="https://github.com/user-attachments/assets/fe34b7a5-94d6-4c53-8af2-713da4d32ee3" />
+<img width="1136" height="586" alt="image" src="https://github.com/user-attachments/assets/5446fb64-20a4-4d21-978a-4a9c38663977" />
+<img width="1532" height="484" alt="image" src="https://github.com/user-attachments/assets/3e6d3ee2-5637-4c0e-815c-9f89db5d88d8" />
