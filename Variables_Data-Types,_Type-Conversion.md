@@ -60,3 +60,22 @@ print(type(e), e)
 ```
 <img width="864" height="594" alt="image" src="https://github.com/user-attachments/assets/5474e1e4-a14e-43bb-b5d5-3329905da52e" />
 <img width="1484" height="140" alt="image" src="https://github.com/user-attachments/assets/00e708b7-9b2c-4cb0-9f9b-3363fdfe72fa" />
+<img width="1608" height="348" alt="image" src="https://github.com/user-attachments/assets/05cf0c93-02e3-4f2d-b617-d4755e12244b" />
+<img width="1362" height="1040" alt="image" src="https://github.com/user-attachments/assets/e4b8f5f9-46c1-47a8-8a99-5d609321af2d" />
+<img width="1008" height="418" alt="image" src="https://github.com/user-attachments/assets/26d9b0fc-c9c1-4243-a156-e1e8dea96623" />
+
+```python
+print(bool(0))      # False
+print(bool(0.0))    # False
+print(bool(""))     # False
+print(bool([]))     # False
+print(bool(None))   # False
+
+print(bool(1))      # True
+print(bool(-5))     # True  ← negative numbers too!
+print(bool("hi"))   # True
+print(bool([1,2]))  # True
+
+```
+<img width="1318" height="718" alt="image" src="https://github.com/user-attachments/assets/98008aa5-0d15-4640-ac00-dfbc28fcffe5" />
+<img width="1178" height="240" alt="image" src="https://github.com/user-attachments/assets/c5b489a2-19df-4bfa-9e69-467efe0179d8" />
