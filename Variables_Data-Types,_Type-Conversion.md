@@ -83,3 +83,14 @@ print(bool([1,2]))  # True
 <img width="1220" height="720" alt="image" src="https://github.com/user-attachments/assets/dab92232-83d9-4fa2-8a44-821919016a69" />
 <img width="1594" height="962" alt="image" src="https://github.com/user-attachments/assets/dbaecc40-0e12-4bea-a3a5-f66502b5584c" />
 <img width="1078" height="180" alt="image" src="https://github.com/user-attachments/assets/0cec7dce-acb8-44da-a537-1ecb6eb883a6" />
+<img width="1638" height="750" alt="image" src="https://github.com/user-attachments/assets/34fdca3a-028f-4f11-8aae-62c73ec7850e" />
+<img width="1654" height="350" alt="image" src="https://github.com/user-attachments/assets/8df2f049-ee90-4451-9d14-2c1782e82339" />
+
+```python
+a = 100        # int
+b = "Kona"     # str
+c = False      # bool
+
+```
+
+<img width="1902" height="498" alt="image" src="https://github.com/user-attachments/assets/2b36ec22-02ff-416e-bb3a-7318e50498a8" />
