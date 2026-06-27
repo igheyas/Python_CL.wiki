@@ -35,3 +35,28 @@ print(type(e))
 <img width="964" height="608" alt="image" src="https://github.com/user-attachments/assets/cb5c3787-e3be-447f-bdaa-a8dcbae59850" />
 
 <img width="1512" height="180" alt="image" src="https://github.com/user-attachments/assets/dbc2ebfe-9215-4d51-948d-32a1a9170b8f" />
+
+<img width="1080" height="642" alt="image" src="https://github.com/user-attachments/assets/a3857a51-5d3a-452e-b77c-e7b61ef2b7f4" />
+
+```python
+x = "10"        # this is a string
+y = int(x)      # now it becomes an integer
+print(type(y))  # <class 'int'>
+```
+<img width="1072" height="444" alt="image" src="https://github.com/user-attachments/assets/783a3945-2de8-41b1-93c0-18da66667c01" />
+
+```python
+a = "25"
+b = int(a)
+c = float(a)
+d = bool(0)
+e = bool(5)
+
+print(type(a), a)
+print(type(b), b)
+print(type(c), c)
+print(type(d), d)
+print(type(e), e)
+```
+<img width="864" height="594" alt="image" src="https://github.com/user-attachments/assets/5474e1e4-a14e-43bb-b5d5-3329905da52e" />
+<img width="1484" height="140" alt="image" src="https://github.com/user-attachments/assets/00e708b7-9b2c-4cb0-9f9b-3363fdfe72fa" />
