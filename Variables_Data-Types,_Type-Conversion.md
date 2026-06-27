@@ -147,3 +147,23 @@ print(isinstance(x, int))  # True
 <img width="676" height="184" alt="image" src="https://github.com/user-attachments/assets/7e9a0b42-2c16-4675-97b9-240d8723da97" />
 
 <img width="484" height="114" alt="image" src="https://github.com/user-attachments/assets/90956586-c5fd-4c29-af9a-973a44b5c46d" />
+
+<img width="908" height="188" alt="image" src="https://github.com/user-attachments/assets/d13f21ea-8804-400d-b528-97ad5b0edc9a" />
+
+```python
+x = 10
+y = 3
+print(x / y)
+print(x // y)
+print(x % y)
+```
+<img width="1200" height="704" alt="image" src="https://github.com/user-attachments/assets/a3860c7a-1e6b-49a7-8bc6-6be3a5546d16" />
+<img width="1296" height="818" alt="image" src="https://github.com/user-attachments/assets/9b03d13e-68c2-4c6d-8a8d-2e36214def28" />
+<img width="1794" height="1074" alt="image" src="https://github.com/user-attachments/assets/5050dbfa-575f-4ac3-91b5-1f4fca248700" />
+<img width="1202" height="1046" alt="image" src="https://github.com/user-attachments/assets/34b9c57a-67c5-40e5-8b47-3c6d7dc76153" />
+<img width="1210" height="490" alt="image" src="https://github.com/user-attachments/assets/996b968f-0aaf-4314-8881-892f7b9621c1" />
+<img width="1578" height="1052" alt="image" src="https://github.com/user-attachments/assets/a2e0f0c1-5c82-4123-a701-a833c0947a95" />
+<img width="1706" height="910" alt="image" src="https://github.com/user-attachments/assets/4101f8b5-cf3e-4f92-988f-8fe5314776b5" />
+<img width="1144" height="590" alt="image" src="https://github.com/user-attachments/assets/c5badddd-4813-40d3-8b08-46e484392610" />
+<img width="1314" height="910" alt="image" src="https://github.com/user-attachments/assets/7e0e93c4-3e41-4bbd-a192-f10e3a3a991e" />
+<img width="1028" height="738" alt="image" src="https://github.com/user-attachments/assets/75efc1e4-2e39-489f-b07c-5601fcb15e5c" />
