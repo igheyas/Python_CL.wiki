@@ -161,3 +161,7 @@ print(x % y)
 <img width="1810" height="868" alt="image" src="https://github.com/user-attachments/assets/d7b6f290-789a-48d9-a261-414963b5b7cd" />
 <img width="1562" height="794" alt="image" src="https://github.com/user-attachments/assets/631a0d7b-437c-40d5-a7e6-73112dc8f69d" />
 <img width="1934" height="658" alt="image" src="https://github.com/user-attachments/assets/3382c04f-6cd9-435a-8981-fb2015b1eec6" />
+
+<img width="1512" height="250" alt="image" src="https://github.com/user-attachments/assets/8eda4fc5-1e63-450e-af32-c9c710b59165" />
+<img width="1222" height="420" alt="image" src="https://github.com/user-attachments/assets/1a64d418-d9c9-4965-a59f-b4d4509d0ac0" />
+<img width="1658" height="816" alt="image" src="https://github.com/user-attachments/assets/1cc6c895-1795-4420-963d-a9bda498c5b6" />
