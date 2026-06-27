@@ -123,3 +123,27 @@ print(type(z)) # <class 'float'>
 <img width="1498" height="602" alt="image" src="https://github.com/user-attachments/assets/824269f2-583d-473d-81cb-c2ef5f8e0d20" />
 
 <img width="1528" height="228" alt="image" src="https://github.com/user-attachments/assets/68a239c5-8391-4a83-8978-69f931a44371" />
+<img width="1480" height="882" alt="image" src="https://github.com/user-attachments/assets/6e922463-311c-4904-ace9-76654a026b66" />
+<img width="1300" height="228" alt="image" src="https://github.com/user-attachments/assets/13becb23-6426-465a-a52e-e48402b9aa09" />
+
+```python
+print(type(10))      # <class 'int'>
+print(type("Hello")) # <class 'str'>
+print(type(None))    # <class 'NoneType'>
+```
+<img width="1034" height="102" alt="image" src="https://github.com/user-attachments/assets/c1ee5e05-0bd8-4928-91a5-e6eb369f6cbb" />
+
+```python
+x = 10
+print(type(x) == int)    # True
+
+# or using isinstance() — the preferred way:
+print(isinstance(x, int))  # True
+```
+<img width="1466" height="470" alt="image" src="https://github.com/user-attachments/assets/04331951-da26-4bd9-a51c-842ab54edb19" />
+
+<img width="712" height="178" alt="image" src="https://github.com/user-attachments/assets/fcd572fc-5e6b-4ae5-8208-aa650ffb71b5" />
+<img width="716" height="194" alt="image" src="https://github.com/user-attachments/assets/6d6ea83b-e4e8-42bc-9bd2-b3d9d747c789" />
+<img width="676" height="184" alt="image" src="https://github.com/user-attachments/assets/7e9a0b42-2c16-4675-97b9-240d8723da97" />
+
+<img width="484" height="114" alt="image" src="https://github.com/user-attachments/assets/90956586-c5fd-4c29-af9a-973a44b5c46d" />
