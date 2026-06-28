@@ -141,15 +141,27 @@ print(type(x) == int)    # True
 print(isinstance(x, int))  # True
 ```
 <img width="1466" height="470" alt="image" src="https://github.com/user-attachments/assets/04331951-da26-4bd9-a51c-842ab54edb19" />
+
+
+#  explanation: Start
+<img width="1792" height="634" alt="image" src="https://github.com/user-attachments/assets/90e51cdb-ff30-4cb2-bb65-ee94074b2951" />
+<img width="1614" height="966" alt="image" src="https://github.com/user-attachments/assets/cb8f7866-123c-4ed3-adc7-7f0669b84053" />
+<img width="1688" height="946" alt="image" src="https://github.com/user-attachments/assets/f7100dd7-46e0-4bc0-a541-f1f1be20e1dc" />
+<img width="1636" height="884" alt="image" src="https://github.com/user-attachments/assets/51de7db8-a215-478e-8126-0d376c86c873" />
+<img width="1780" height="470" alt="image" src="https://github.com/user-attachments/assets/a87a3f06-8eb5-4704-b980-aea916f8dd26" />
+<img width="1284" height="618" alt="image" src="https://github.com/user-attachments/assets/4259d887-c914-4d11-bfd3-e03a2ca2556d" />
+
+
+# Explanation: End
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 <img width="712" height="178" alt="image" src="https://github.com/user-attachments/assets/fcd572fc-5e6b-4ae5-8208-aa650ffb71b5" />
-bbbbbbbbbbbbbbbbbbbbbbb
+
 <img width="716" height="194" alt="image" src="https://github.com/user-attachments/assets/6d6ea83b-e4e8-42bc-9bd2-b3d9d747c789" />
-ccccccccccccccccccccccccc
+
 <img width="676" height="184" alt="image" src="https://github.com/user-attachments/assets/7e9a0b42-2c16-4675-97b9-240d8723da97" />
-ddddddddddddddddddddddddd
+
 <img width="484" height="114" alt="image" src="https://github.com/user-attachments/assets/90956586-c5fd-4c29-af9a-973a44b5c46d" />
-eeeeeeeeeeeeeeeeeeee
+
 <img width="908" height="188" alt="image" src="https://github.com/user-attachments/assets/d13f21ea-8804-400d-b528-97ad5b0edc9a" />
 
 ```python
