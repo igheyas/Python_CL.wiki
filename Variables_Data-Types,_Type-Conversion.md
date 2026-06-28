@@ -219,3 +219,31 @@ int("hello")
 <img width="1718" height="638" alt="image" src="https://github.com/user-attachments/assets/79026212-e1be-4aad-9578-c3b5865b15c3" />
 
 # Explanation: End
+
+
+```python
+
+print(y)
+```
+
+<img width="1236" height="406" alt="image" src="https://github.com/user-attachments/assets/63669cd4-ab9a-4a25-bb2e-8de9e3a81a56" />
+
+```python
+a = [1,2,3]
+print(a[10]) 
+
+```
+<img width="1314" height="446" alt="image" src="https://github.com/user-attachments/assets/f5ae20e2-d026-40c8-807c-4dbba6e6fb3a" />
+
+```python
+d = {"name": "Iffat"}
+print(d["age"])    
+
+```
+<img width="1662" height="442" alt="image" src="https://github.com/user-attachments/assets/466d114f-d70b-4c98-ad6e-569b873e1a53" />
+
+```python
+print(10 / 0)
+```
+
+<img width="1420" height="352" alt="image" src="https://github.com/user-attachments/assets/9964970e-268b-4ab7-9140-1a64bb6e592c" />
