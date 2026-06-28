@@ -207,3 +207,15 @@ int("hello")
 ```python
 "hello" + 5         # TypeError
 ```
+
+<img width="1400" height="442" alt="image" src="https://github.com/user-attachments/assets/bdb55192-9e21-4069-a9fb-d108f9d0e77e" />
+<img width="1282" height="432" alt="image" src="https://github.com/user-attachments/assets/f0ebe388-ed96-47eb-b037-75ef463f1d55" />
+
+# Explanation: start
+<img width="1746" height="870" alt="image" src="https://github.com/user-attachments/assets/2b8f6c90-7cda-431a-81aa-467abfc1f47d" />
+<img width="1848" height="1074" alt="image" src="https://github.com/user-attachments/assets/b571f18f-8ec2-43c9-bda1-d1f52fb84437" />
+<img width="1556" height="678" alt="image" src="https://github.com/user-attachments/assets/eae980f0-4306-4793-b13c-586ebad7274a" />
+<img width="1244" height="582" alt="image" src="https://github.com/user-attachments/assets/7f998ce0-2ecc-43f4-9258-2f6d1eb40ea3" />
+<img width="1718" height="638" alt="image" src="https://github.com/user-attachments/assets/79026212-e1be-4aad-9578-c3b5865b15c3" />
+
+# Explanation: End
