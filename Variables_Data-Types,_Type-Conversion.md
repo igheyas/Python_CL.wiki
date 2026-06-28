@@ -186,3 +186,24 @@ print(10 / 0)       # ZeroDivisionError
 
 ```
 <img width="1300" height="210" alt="image" src="https://github.com/user-attachments/assets/6435c99d-ddbd-47e8-abaa-5967feb1754a" />
+
+```python
+
+int("hello")     
+```
+<img width="1246" height="328" alt="image" src="https://github.com/user-attachments/assets/47f9ac25-13f7-4e5d-b1b4-27b8c62497ac" />
+
+# Explanation of the error message: start
+<img width="1462" height="900" alt="image" src="https://github.com/user-attachments/assets/4e1361be-c46a-4a22-8514-1eaaada2565e" />
+<img width="1602" height="468" alt="image" src="https://github.com/user-attachments/assets/563cb369-f60a-40a5-9e24-5e99cdd947ad" />
+<img width="1646" height="814" alt="image" src="https://github.com/user-attachments/assets/090d6948-31a0-4129-bf16-851216cf8447" />
+<img width="1550" height="976" alt="image" src="https://github.com/user-attachments/assets/18de970e-8da6-41af-a79b-22892e8042f2" />
+<img width="1612" height="476" alt="image" src="https://github.com/user-attachments/assets/8f6acc0b-ed58-417d-bc47-474afc40e593" />
+<img width="1910" height="1004" alt="image" src="https://github.com/user-attachments/assets/e5112637-6c46-489b-88de-d4a55b51ade0" />
+
+
+# Explanation of the error message: End
+
+```python
+"hello" + 5         # TypeError
+```
