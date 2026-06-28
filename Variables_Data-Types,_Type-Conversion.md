@@ -292,3 +292,9 @@ print(type(x // y)) # <class 'int'>   — floor division returns int when both i
 <img width="1110" height="416" alt="image" src="https://github.com/user-attachments/assets/2ed0db65-c855-478b-8a36-44737c1c64fd" />
 <img width="1054" height="344" alt="image" src="https://github.com/user-attachments/assets/03f2e343-b216-44e1-b4e9-dce6c0ead0f2" />
 <img width="1430" height="378" alt="image" src="https://github.com/user-attachments/assets/111df8d0-d743-4d51-b4cc-ea7084e03eab" />
+
+# Question 8
+<img width="1306" height="192" alt="image" src="https://github.com/user-attachments/assets/f9de72b1-60c0-455e-8845-e02ec02ddffe" />
+<img width="1118" height="816" alt="image" src="https://github.com/user-attachments/assets/daeed396-d124-4896-90e9-f91a47cffdd2" />
+<img width="1548" height="1004" alt="image" src="https://github.com/user-attachments/assets/327c9b17-f133-43a8-b87c-3af49bc81b65" />
+<img width="1464" height="310" alt="image" src="https://github.com/user-attachments/assets/d96c92d6-9f4e-435c-b107-c40306c9e3da" />
