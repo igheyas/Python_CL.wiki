@@ -165,3 +165,24 @@ print(x % y)
 <img width="1512" height="250" alt="image" src="https://github.com/user-attachments/assets/8eda4fc5-1e63-450e-af32-c9c710b59165" />
 <img width="1222" height="420" alt="image" src="https://github.com/user-attachments/assets/1a64d418-d9c9-4965-a59f-b4d4509d0ac0" />
 <img width="1658" height="816" alt="image" src="https://github.com/user-attachments/assets/1cc6c895-1795-4420-963d-a9bda498c5b6" />
+<img width="1586" height="640" alt="image" src="https://github.com/user-attachments/assets/591993ce-d2e6-48ce-a68b-d8245348308c" />
+<img width="1464" height="468" alt="image" src="https://github.com/user-attachments/assets/fe668bf1-60f7-4b70-a1b5-5032172e044f" />
+<img width="1836" height="942" alt="image" src="https://github.com/user-attachments/assets/5fd27f2c-976d-4866-9a64-cdc2964a0def" />
+<img width="1658" height="784" alt="image" src="https://github.com/user-attachments/assets/f9d1965e-04ba-4f95-be2f-933f50643be9" />
+<img width="1750" height="588" alt="image" src="https://github.com/user-attachments/assets/cd79faeb-4aeb-44bf-aefb-6dc4712bb319" />
+<img width="1706" height="988" alt="image" src="https://github.com/user-attachments/assets/c9f5c7bb-b1b2-47ad-abdf-8ce865d7b28e" />
+<img width="1376" height="150" alt="image" src="https://github.com/user-attachments/assets/bdbaeb2d-4636-4639-95a4-fe4600c23352" />
+<img width="752" height="124" alt="image" src="https://github.com/user-attachments/assets/cf246dee-991f-4eea-af18-ce263ef9507f" />
+
+```python
+int("hello")        # ValueError
+"hello" + 5         # TypeError
+print(y)            # NameError
+a = [1,2,3]
+print(a[10])        # IndexError
+d = {"name": "Iffat"}
+print(d["age"])     # KeyError
+print(10 / 0)       # ZeroDivisionError
+
+```
+<img width="1300" height="210" alt="image" src="https://github.com/user-attachments/assets/6435c99d-ddbd-47e8-abaa-5967feb1754a" />
