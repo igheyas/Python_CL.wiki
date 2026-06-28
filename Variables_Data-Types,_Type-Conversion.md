@@ -261,3 +261,28 @@ print(10 / 0)
 ```
 
 <img width="1420" height="352" alt="image" src="https://github.com/user-attachments/assets/9964970e-268b-4ab7-9140-1a64bb6e592c" />
+
+<img width="822" height="188" alt="image" src="https://github.com/user-attachments/assets/5bacab6a-72f7-4408-9806-b7007559c24c" />
+
+```python
+x = 5
+y = 2
+print(x ** y)
+print(type(x / y))
+print(type(x // y))
+
+```
+
+<img width="1532" height="398" alt="image" src="https://github.com/user-attachments/assets/b414862d-0333-40ac-b6ee-cafd29160a1e" />
+<img width="1122" height="276" alt="image" src="https://github.com/user-attachments/assets/e666e011-b00d-42db-944a-4988b29fd1ac" />
+<img width="1342" height="854" alt="image" src="https://github.com/user-attachments/assets/b8b3c71f-9fe0-489d-ba04-93ca5a1a3625" />
+<img width="1266" height="190" alt="image" src="https://github.com/user-attachments/assets/463a8d62-ee76-4196-be5d-8e868d2f9733" />
+
+```python
+x = 5
+y = 2
+print(x ** y)       # 25  — 5 raised to power 2
+print(type(x / y))  # <class 'float'>  — true division always returns float
+print(type(x // y)) # <class 'int'>   — floor division returns int when both inputs are int
+```
+<img width="1482" height="760" alt="image" src="https://github.com/user-attachments/assets/dd85bd44-186b-454d-813a-e7b181e10e9b" />
