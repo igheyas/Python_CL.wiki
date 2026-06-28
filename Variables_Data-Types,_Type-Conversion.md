@@ -286,3 +286,9 @@ print(type(x / y))  # <class 'float'>  — true division always returns float
 print(type(x // y)) # <class 'int'>   — floor division returns int when both inputs are int
 ```
 <img width="1482" height="760" alt="image" src="https://github.com/user-attachments/assets/dd85bd44-186b-454d-813a-e7b181e10e9b" />
+
+<img width="738" height="402" alt="image" src="https://github.com/user-attachments/assets/eba1c29e-3eca-4118-8db8-d2d2b5a4a4d2" />
+<img width="1736" height="900" alt="image" src="https://github.com/user-attachments/assets/4a339e6a-d475-4b0e-ba5c-3e8341cd491a" />
+<img width="1110" height="416" alt="image" src="https://github.com/user-attachments/assets/2ed0db65-c855-478b-8a36-44737c1c64fd" />
+<img width="1054" height="344" alt="image" src="https://github.com/user-attachments/assets/03f2e343-b216-44e1-b4e9-dce6c0ead0f2" />
+<img width="1430" height="378" alt="image" src="https://github.com/user-attachments/assets/111df8d0-d743-4d51-b4cc-ea7084e03eab" />
