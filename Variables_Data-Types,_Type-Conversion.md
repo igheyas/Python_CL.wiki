@@ -153,6 +153,30 @@ print(isinstance(x, int))  # True
 
 
 # Explanation: End
+
+# Explanation on equality Operator: Start
+<img width="1430" height="548" alt="image" src="https://github.com/user-attachments/assets/8119d9af-5dd4-430d-9587-99a45625ee4d" />
+
+```python
+5 == 5      # True
+5 == 6      # False
+"hello" == "hello"   # True
+
+```
+<img width="1224" height="576" alt="image" src="https://github.com/user-attachments/assets/a0d1ed20-dc71-478d-8205-699e1ea1993e" />
+
+```python
+
+x = 10      # assignment
+x == 10     # equality check → True
+
+```
+<img width="1532" height="180" alt="image" src="https://github.com/user-attachments/assets/0ec514cd-6a8a-4630-af8a-15dbbc9b0465" />
+
+<img width="774" height="144" alt="image" src="https://github.com/user-attachments/assets/1c6bcd70-ffec-4c88-903d-6a37d3cf2f8d" />
+
+# Explanation on equality Operator: End
+
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 <img width="712" height="178" alt="image" src="https://github.com/user-attachments/assets/fcd572fc-5e6b-4ae5-8208-aa650ffb71b5" />
 
