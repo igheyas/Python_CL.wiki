@@ -322,3 +322,21 @@ print(type(x // y)) # <class 'int'>   — floor division returns int when both i
 <img width="1118" height="816" alt="image" src="https://github.com/user-attachments/assets/daeed396-d124-4896-90e9-f91a47cffdd2" />
 <img width="1548" height="1004" alt="image" src="https://github.com/user-attachments/assets/327c9b17-f133-43a8-b87c-3af49bc81b65" />
 <img width="1464" height="310" alt="image" src="https://github.com/user-attachments/assets/d96c92d6-9f4e-435c-b107-c40306c9e3da" />
+
+# Question 9
+<img width="1332" height="232" alt="image" src="https://github.com/user-attachments/assets/1e18545f-ceab-4b8b-b0b2-47a2aad3b671" />
+<img width="1454" height="878" alt="image" src="https://github.com/user-attachments/assets/066d96e8-3bca-4b08-b529-11794aa648b2" />
+<img width="1614" height="342" alt="image" src="https://github.com/user-attachments/assets/c66de978-0663-4597-a9a8-010d6ec62bc6" />
+
+```python
+x = [1, 2, 3]
+y = x
+print(y is x)   # True — same object
+print(y == x)   # True — same value
+
+a = [1, 2, 3]
+b = [1, 2, 3]
+print(a is b)   # False — different objects in memory
+print(a == b)   # True  — same values
+```
+<img width="1564" height="794" alt="image" src="https://github.com/user-attachments/assets/f92479bc-4671-4818-ac6d-a90d7fedf6d1" />
